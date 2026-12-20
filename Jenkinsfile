@@ -1,6 +1,6 @@
 pipeline{
   agent any
-  stagea{
+  stages{
     stage('checout'){
       steps{
         checkout scm
